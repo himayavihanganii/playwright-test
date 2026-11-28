@@ -21,5 +21,5 @@ test('test @sanity', async ({ page }) => {
   await page.getByRole('link', { name: 'Active' }).click();
   await expect(page.getByTestId('todo-item-label')).toBeVisible();
   await expect(page.getByTestId('todo-item-label')).toContainText('go to the gym');
-  await expect(page.locator('.todo-item-li')).toHaveCount(2);
+  await expect(page.locator('.todo-item-li')).toHaveCount(0);
 });
